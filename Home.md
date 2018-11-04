@@ -1,6 +1,6 @@
 # OVERHACK DISCORD BOT WIKI
 Welcome to the official GitHub repository for the **Overhack Discord Bot**. **Overhack Project** is a free competitive platform, with a dedicated Anti-Cheat, for the first time as a server-side application.
-If you want to know more about **Overhack Project** please [click here](https://www.overhack.cloud).
+If you want to know more about **Overhack Project** please [click here](https://www.overhack.one).
 
 <div align="center">
    <table align="center"><tbody>
@@ -9,7 +9,7 @@ If you want to know more about **Overhack Project** please [click here](https://
          <td>v1.0</td>
       </tr>
       <tr>
-         <td colspan="2"><a href="https://www.overhack.cloud">https://www.overhack.cloud</a></td>
+         <td colspan="2"><a href="https://www.overhack.one">https://www.overhack.one</a></td>
       </tr>
    </tbody></table>
 </div>
